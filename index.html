@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bii's Clothing - Home</title>
+  <style>
+    
+    
+    body {
+      background-image: url('w1.jpg');
+      background-size: cover;       /* Make image cover whole screen */
+      background-repeat: no-repeat; /* Don’t repeat the image */
+      background-position: center;  /* Center the image */
+      background-attachment: fixed; /* Make background fixed when scrolling */
+      /* Optional: add a fallback color */
+      background-color: #fdf6f2;    
+      font-family: 'Georgia', serif;
+      color: #222;
+      line-height: 1.6;
+    }
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(192, 139, 137, 0.35); /* semi-transparent for glass effect */
+  backdrop-filter: blur(12px) saturate(150%);
+  -webkit-backdrop-filter: blur(12px) saturate(150%);
+  padding: 1rem 5%;
+  border-radius: 70px; /* more curved like a water droplet */
+  margin: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+nav .logo {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #fff3f0;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+}
+
+nav ul {
+  list-style: none;
+  justify-content: flex-start;
+  gap: 1.5rem;
+  display: flex;
+  padding-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fdf6f2;
+  padding: 0.5rem 1.2rem;
+  border-radius: 30px; /* rounder buttons */
+  transition: all 0.3s ease;
+  font-weight: 500;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: rgba(255, 255, 255, 0.05);
+  box-shadow: inset 0 0 2px rgba(255, 255, 255, 0.1);
+}
+
+nav ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+  border: 1px solid #fff3f0;
+}
+
+nav ul li a.active {
+  border: 1px solid #fff3f0;
+  background-color: rgba(255, 255, 255, 0.3);
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.3);
+}
+
+.login-button a {
+  color: #e08c89;  border: 2px solid #c08b89;
+background: #eedac2;
+  padding: 6px 12px;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: background 0.3s, color 0.3s;
+}
+
+.login-button a:hover {
+  background: #c08b89;
+  color: white;
+}
+
+    .hero {
+      position: relative;
+      background-image: url('images/hero-bg.jpg');
+      background-size: cover;
+      background-position: center;
+      padding: 6rem 10%;
+      color: #fff3f0;
+      text-align: left;
+      font-weight: 600;
+      border-radius: 60px;
+      margin: 1.5rem;
+      box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.4);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url('images/overlay-texture.png'); /* optional overlay image */
+      opacity: 0.2;
+      pointer-events: none;
+      border-radius: 60px;
+      z-index: 0;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 0.5rem;
+      text-shadow: 1px 1px 5px #805152;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      font-style: italic;
+      max-width: 600px;
+      text-shadow: 1px 1px 3px #805152;
+      margin-bottom: 2rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero .btn-primary {
+      background-color: #805152;
+      color: #fff3f0;
+      padding: 0.8rem 2rem;
+      border: none;
+      border-radius: 25px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      box-shadow: 0 4px 8px rgba(133, 99, 74, 0.7);
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero .btn-primary:hover {
+      background-color: #9a6a6a;
+      box-shadow: 0 6px 12px rgba(154, 106, 106, 0.8);
+      animation: pulse 1s ease infinite;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      padding: 3rem 5%;
+      background: #d7a49a; /* soft warm background */
+      border-radius: 60px;
+    }
+
+    .product-card {
+      background: #c08b89;
+      border-radius: 30px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.4s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-10px) scale(1.03);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-bottom: 2px solid #b38f75;
+    }
+
+    /* Locked Product Styles */
+    .product-card.locked {
+      position: relative;
+      pointer-events: none;
+      filter: grayscale(100%);
+      opacity: 0.9;
+      background-color: #b38f75;
+    }
+
+    .product-card.locked::before {
+      content: '🔒 Upcoming';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: rgba(132, 99, 74, 0.82); /* #84634a background */
+      color: #fff3f0;
+      font-size: 1.2rem;
+      font-weight: bold;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-shadow: 1px 1px 3px #000;
+      z-index: 1;
+      border-radius: 30px;
+    }
+
+    .description {
+      padding: 1rem;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    footer {
+      background-color: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      text-align: center;
+      padding: 4rem 5%;   
+      font-size: 1.2rem;
+      border-radius: 40px;
+      margin: 1rem 3%;    
+    }
+
+    footer .footer-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1000px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    footer .contact-info {
+      flex: 1;
+      text-align: left;
+      font-weight: 500;
+    }
+
+    footer .location-photo {
+      flex: 1;
+      max-width: 250px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(134, 131, 132, 0.6);
+    }
+
+    footer .location-photo img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 15px;
+    }
+
+    footer small {
+      display: block;
+      margin-top: 1rem;
+      color: #84634a;
+    }
+
+    footer a {
+      color: #fff3f0;
+      text-decoration: underline;
+    }
+
+    footer a:hover {
+      color: #9a6a6a;
+    }
+
+    /* Animation */
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(133, 99, 74, 0.7);
+      }
+      70% {
+        transform: scale(1.05);
+        box-shadow: 0 0 15px 5px rgba(133, 99, 74, 0.5);
+      }
+      100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(133, 99, 74, 0);
+      }
+    }
+  </style>
+</head>
+<body>
+ <nav>
+    <div class="logo">👗 Bii's Clothing</div>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="purchase.html">Purchase</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li class="login-button"><a href="login.html">Login/signin</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <h1>Wear Your Identity</h1>
+    <p>Discover unique styles that speak your story. Feel confident and empowered in every outfit.</p>
+    <a href="purchase.html" class="buy-button"><button class="btn-primary">Shop Now</button></a>
+
+  </section>
+
+  <section class="product-grid">
+    <div class="product-card"><a href="purchase.html">
+  <img src="w8.jpg" alt="Product 1">
+</a>
+      <div class="description">Vintage-Inspired Dress</div>
+    </div>
+    <div class="product-card">
+    <a href=" purchase.html">  <img src="w11.jpg" alt="Product 2"></a>
+      <div class="description">Modern Ethnic Blend</div>
+    </div>
+    <div class="product-card locked">
+      <img src="w5.jpg" alt="Product 3">
+      <div class="description">Urban Crochet Fusion</div>
+    </div>
+  </section> 
+
+  <footer>
+    <div class="footer-info">
+      <div class="contact-info"> 
+        <p>📍 Bii's Clothing Store<br> 
+        📞 +251-900-000-000<br> 
+        📧 <a href="mailto:bii@clothing.com">bii@clothing.com</a></p> 
+      </div> 
+      <div class="location-photo">
+        <img src="w2.jpg" alt="Store Location">
+      </div>
+    </div> 
+    <small>&copy; 2025 Bii's Clothing. All rights reserved.</small> 
+  </footer> 
+</body>
+</html>

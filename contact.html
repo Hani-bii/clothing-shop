@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bii's Clothing - Contact Us</title>
+  <style>
+        body {
+      background-image: url('w1.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-attachment: fixed;
+      background-color: #fdf6f2;
+      font-family: 'Georgia', serif;
+      color: #222;
+      line-height: 1.6;
+      padding-bottom: 4rem;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(90deg, #c08b89, #d7a49a);
+      padding: 1rem 5%;
+      border-radius: 50px;
+      margin-bottom: 2rem;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    nav .logo {
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: #fff3f0;
+    }
+
+    nav ul {
+  list-style: none;
+  justify-content:flex-start;
+  gap: 1.5rem;
+  display: flex;
+  padding-left: 20px; /* or margin-left */
+}
+    nav ul li a {
+      text-decoration: none;
+      color: #fdf6f2;
+      padding: 0.4rem 1rem;
+      border-radius: 20px;
+      font-weight: 500;
+      border: 1px solid transparent;
+      transition: all 0.3s ease;
+    }
+
+    nav ul li a:hover, nav ul li a.active {
+      border: 1px solid #fff3f0;
+      background-color: rgba(255,255,255,0.2);
+    }
+.login-button a {
+  color: #e08c89;  border: 2px solid #c08b89;
+background: #eedac2;
+  padding: 6px 12px;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: background 0.3s, color 0.3s;
+}
+
+.login-button a:hover {
+  background: #c08b89;
+  color: white;
+}
+
+
+    .contact-section {
+      max-width: 700px;
+      margin: 3rem auto;
+      background: #d7a49a;
+      border-radius: 60px;
+      padding: 3rem 4rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      color: #fff3f0;
+      font-weight: 600;
+      text-align: center;
+      line-height: 1.7;
+    }
+
+    .contact-section h1 {
+      font-size: 3rem;
+      margin-bottom: 1.5rem;
+      text-shadow: 1px 1px 4px #805152;
+      font-weight: 700;
+    }
+
+    form {
+      margin-top: 2rem;
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #fff3f0;
+      text-shadow: 1px 1px 2px #805152;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 0.7rem 1rem;
+      margin-bottom: 1.5rem;
+      border-radius: 30px;
+      border: none;
+      font-size: 1rem;
+      font-family: 'Georgia', serif;
+      resize: vertical;
+      box-shadow: inset 1px 1px 6px rgba(255,255,255,0.7);
+      background-color: #f0dedb;
+      color: #5a3b37;
+      transition: box-shadow 0.3s ease;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    textarea:focus {
+      outline: none;
+      box-shadow: 0 0 8px 3px #bf8f75;
+      background-color: #fff3f0;
+    }
+
+    textarea {
+      min-height: 100px;
+      font-family: 'Georgia', serif;
+    }
+
+    button {
+      background-color: #c08b89;
+      color: #fff3f0;
+      border: none;
+      padding: 1rem 2rem;
+      border-radius: 40px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      display: block;
+      margin: 0 auto;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    }
+
+    button:hover {
+      background-color: #bf8f75;
+    }
+
+    footer {
+      background-color: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      text-align: center;
+      padding: 4rem 5%;   
+      font-size: 1.2rem;
+      border-radius: 40px;
+      margin: 1rem 3%;    
+    }
+
+    footer .footer-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1000px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    footer .contact-info {
+      flex: 1;
+      text-align: left;
+      font-weight: 500;
+    }
+
+    footer .location-photo {
+      flex: 1;
+      max-width: 250px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(134, 131, 132, 0.6);
+    }
+
+    footer .location-photo img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 15px;
+    }
+
+    footer small {
+      display: block;
+      margin-top: 1rem;
+      color: #84634a;
+    }
+
+    footer a {
+      color: #fff3f0;
+      text-decoration: underline;
+    }
+
+    footer a:hover {
+      color: #9a6a6a;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+         <div class="logo">👗 Bii's Clothing</div>
+      <ul class="nav-links" align="right">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="purchase.html">Purchase</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+         <li class="login-button"><a href="login.html">Login/signin</a></li>
+    </ul>
+  </nav>
+
+  <section class="contact-section">
+    <h1>Contact Us</h1>
+    <p>We'd love to hear from you! Send us your questions, feedback, or inquiries and we'll respond as soon as possible.</p>
+
+    <form action="messagesent.html" method="post">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Your email address" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="footer-info">
+      <div class="contact-info"> 
+        <p>📍 Bii's Clothing Store<br> 
+        📞 +251-900-000-000<br> 
+        📧 <a href="mailto:bii@clothing.com">bii@clothing.com</a></p> 
+      </div> 
+      <div class="location-photo">
+        <img src="w2.jpg" alt="Store Location" />
+      </div>
+    </div> 
+    <small>&copy; 2025 Bii's Clothing. All rights reserved.</small> 
+  </footer>
+</body>
+</html>

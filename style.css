@@ -1,0 +1,138 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Georgia', serif;
+}
+
+/* Classic Color Palette */
+:root {
+  --main-bg: #f9f5f0;
+  --classic: #4b3b2a;
+  --accent: #c8a165;
+  --hover: #f0e2d0;
+  --locked: #aaa;
+}
+
+/* Body Styling */
+body {
+  background-color: var(--main-bg);
+  color: var(--classic);
+}
+
+/* Navbar */
+.navbar {
+  background-color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid var(--accent);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: var(--classic);
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.nav-links li a:hover {
+  background-color: var(--hover);
+  border: 1px solid var(--accent);
+}
+
+.nav-links li a:visited {
+  color: #684421;
+}
+
+/* Hero Section */
+.hero-section {
+  text-align: center;
+  padding: 3rem 1rem;
+  background-color: var(--hover);
+}
+
+.hero-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Product Preview */
+.product-preview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  padding: 2rem;
+  gap: 1rem;
+}
+
+.product-card {
+  background-color: white;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  text-align: center;
+  padding: 1rem;
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: scale(1.02);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-card.locked {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #eee;
+  margin-top: 2rem;
+  border-top: 1px solid var(--accent);
+}
+
+.map-image {
+  width: 300px;
+  margin-top: 1rem;
+  border-radius: 8px;
+}
+
+.buy-link {
+  display: inline-block;
+  margin-top: 1rem;
+  background-color: var(--classic);
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.buy-link:hover {
+  background-color: var(--accent);
+}

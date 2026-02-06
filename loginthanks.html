@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payment Success - Bii's Clothing</title>
+  <style>
+    body {
+      background-image: url('w1.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      font-family: Georgia, serif;
+      color: #222;
+      padding: 3rem 5%;
+      background-color: #fdf6f2;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .container {
+      background: #d7a49a;
+      border-radius: 40px;
+      padding: 3rem 2rem;
+      max-width: 600px;
+      margin: 0 auto;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      color: #fff3f0;
+      text-shadow: 1px 1px 4px #805152;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      font-size: 1.3rem;
+      margin-bottom: 2rem;
+      font-weight: 600;
+    }
+
+    a.button {
+      display: inline-block;
+      background-color: #805152;
+      color: #fff3f0;
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      font-weight: 700;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 5px 10px rgba(133, 99, 74, 0.7);
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    a.button:hover {
+      background-color: #9a6a6a;
+      box-shadow: 0 6px 15px rgba(154, 106, 106, 0.9);
+      animation: pulse 1s ease infinite;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(133, 99, 74, 0.7);
+      }
+      70% {
+        transform: scale(1.05);
+        box-shadow: 0 0 15px 5px rgba(133, 99, 74, 0.5);
+      }
+      100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(133, 99, 74, 0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Thank You!</h1>
+    <p>We really appreciate you logging in; now we can collaborate and build much more. </p>
+    <a href="index.html" class="button">Return to Home</a>
+  </div>
+</body>
+</html>
